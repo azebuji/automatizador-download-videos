@@ -1,0 +1,34 @@
+Ir em um desses 2 sites:
+
+-> STAR TREK CLÁSSICA <-
+
+https://jornadanasestlelasmidiarj.blogspot.com/2017/06/assistir-online-star-trek-serie.html
+https://startrekptbr.blogspot.com/2013/07/assistir-online-star-trek-serie_6.html
+
+dar play e ir em f12 e copiar o endereço do stream que geralmente é um id, pode estar com docid ou drive
+
+https://rr5---sn-bg0s7n7k.c.drive.google.com/videoplayback?expire=1755390559&ei=L_igaNHEFraBu7APzZiXuAE&ip=177.5.130.137&id=cb01cc48c04890b2&itag=140&source=webdrive&requiressl=yes&xpc=EghonaK1InoBAQ==&met=1755379759,&mh=Oo&mm=32,26&mn=sn-bg0s7n7k,sn-gpv7kne7&ms=su,onr&mv=m&mvi=5&pl=23&rms=su,su&ttl=transient&susc=dr&driveid=1wZVDe52R1np0o_VlC8xVli-u2-EXiE_J&app=explorer&eaua=Ne8COqCebbk&mime=audio/mp4&vprv=1&prv=1&rqh=1&gir=yes&clen=50479634&dur=3119.043&lmt=1719538312866998&mt=1755379482&fvip=1&subapp=DRIVE_WEB_FILE_VIEWER&txp=0000224&sparams=expire,ei,ip,id,itag,source,requiressl,xpc,ttl,susc,driveid,app,eaua,mime,vprv,prv,rqh,gir,clen,dur,lmt&sig=AJfQdSswRQIgSWsq7xiazsusl20ZTGOmD64ET5N2ns1mQ9qiXsxufLYCIQCsueGUoVxDVrpxIKUCwiUmQZWYFG5sK1NKu37jrbw8Bg==&lsparams=met,mh,mm,mn,ms,mv,mvi,pl,rms&lsig=APaTxxMwRAIgZfpztz8m7p5g1BTIm7ZB_LBeQlRQz2GQIbgSxkpK2gYCIBEw-uuM0UzAK6A2lVQcgowSbThdPSlPLQvqs9Vw7sS1&alr=yes&cpn=JiL-YCEoWrCpqDYD&c=WEB_EMBEDDED_PLAYER&cver=1.20250812.21.00&range=137406-273996&rn=5&rbuf=8195&ump=1&srfvp=1
+
+depois so substituir o id achado no lugar do ID_DO_ARQUIVO logo abaixo
+
+https://drive.google.com/uc?export=download&id=ID_DO_ARQUIVO
+
+https://drive.google.com/uc?export=download&id=1bFHQBouxfnccAzHmbafIxLLWMAMm5Kwq
+
+1lXpZ7IpH0fN8XSXWREZrYoeawnAmkDI7
+
+site para pegar a sequência correta: https://replayoutv.comunidades.net/jornada-nas-estrelas-1-temporada
+
+----------------------------------------------------------------------------------------------------------------------------------------------------
+-> STAR TREK A NOVA GERAÇÃO <-
+
+Site com os epis
+
+https://jornadanasestrelasepisodiosmidia.blogspot.com/2017/07/assistir-online-star-trek-nova-geracao.html
+
+e usar esse link abaixo só substituindo o id, o id se encontra inspecionando o video, que tem um iframe com o id do video
+
+https://drive.usercontent.google.com/download?id=1LDTi_5EaJ-n-5X7wFcKLcFTcYQNp0gww&export=download
+
+
+
